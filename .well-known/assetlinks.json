@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.digitalproaction.cerebro",
+    "sha256_cert_fingerprints": ["3D:9E:CF:54:8B:36:1E:FC:F4:82:28:F9:61:C3:B4:11:8F:6B:27:F4:F9:0B:B5:7A:53:3D:1D:0B:A5:A3:BA:F1"]
+  }
+}]
